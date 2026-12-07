@@ -1,0 +1,1186 @@
+{
+  "header": "BEACON COMPUTING INITIATIVE",
+  "lead_developer": "Chance Joaquin Boone",
+  "developer_initials": "CJB",
+  "timezone": "America/Los_Angeles",
+  "schema": "bci.source-document-manifest.v1",
+  "project_number": "P0009",
+  "document_number": "D000005",
+  "revision": 1,
+  "date": "2026-12-06",
+  "developer_seal": "CJB-DEV-2026-12-06-P0009-D000005-R0001",
+  "repository": "BeaconComputingInitiative/BCI-Nexus",
+  "snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+  "scope": "Existing Markdown, text, reStructuredText, AsciiDoc, PDF, Word and OpenDocument source documents. BCI numbering/control files are excluded.",
+  "preservation_policy": "Hash original bytes; do not edit source content, headers, timestamps or developer logs. Store new IDs and verification evidence here. Audit issue time is distinct from historical source timestamps.",
+  "developer_logs": [
+    {
+      "path": "docs/DEVELOPERS_LOG.md",
+      "kind": "developer_log",
+      "sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42"
+    }
+  ],
+  "coverage": {
+    "documents_hashed": 15,
+    "unresolved_original_creation_dates": 15,
+    "alignment_counts": {
+      "HISTORICAL_MATCH_LATEST_UNCOVERED": 1,
+      "LATEST_COMMIT_DATE_MATCH": 9,
+      "DEVELOPER_OR_HISTORY_LOG_SOURCE": 1,
+      "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP": 3,
+      "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG": 1
+    }
+  },
+  "documents": [
+    {
+      "path": "README.md",
+      "project_number": "P0009",
+      "document_number": "D000007",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000007-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "1cdd750bfddce42791839c9210fab45cf0df3d68af753c43154ea202338348f1",
+      "bytes": 8467,
+      "github_blob_sha": "93df94d9f7d652618a131c1c2c88bae76eeffda6",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "44be833120cc57a8e4aa24469235f90917d05af5",
+          "author_date": "2026-11-02T00:38:53Z",
+          "committer_date": "2026-11-02T00:38:53Z",
+          "subject": "docs(training): record verified Stage-3 completion and Stage-4 corpus gate"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "92b611ea908488fd3526e2fec053a6e780b383a0",
+          "author_date": "2026-10-31T14:08:44Z",
+          "committer_date": "2026-10-31T14:08:44Z",
+          "subject": "Initial BCI Nexus integration architecture"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "HISTORICAL_MATCH_LATEST_UNCOVERED",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 22,
+            "excerpt": "| 01 | 2026-10-31 14:08:44 UTC | [`92b611ea908`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/92b611ea908488fd3526e2fec053a6e780b383a0) | Initial BCI Nexus integration architecture | no per-commit workflow evidence |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 23,
+            "excerpt": "| 02 | 2026-10-31 14:22:43 UTC | [`8a1e3ed417a`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/8a1e3ed417abdf52d32f1f4340d22ebd971f537a) | docs: publish verified Nexus three-project integration register | no per-commit workflow evidence |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 24,
+            "excerpt": "| 03 | 2026-10-31 14:30:19 UTC | [`b1a2bf7356f`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/b1a2bf7356f8b829f191a6a430fe42c322959f19) | feat: add Nexus read-only integration CLI, adapters, journal, and tests | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41210476241) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 29,
+            "excerpt": "| 08 | 2026-10-31 14:55:16 UTC | [`09e84c83056`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/09e84c83056d8684bbf1a7a269220eae79799c6f) | docs: integrate BCIBot agent actions and development into Nexus | [failure](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41212361859) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 36,
+            "excerpt": "| 15 | 2026-10-31 15:50:48 UTC | [`54d1229c92b`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/54d1229c92b934e67d7c65810c7fa55f37cae7b4) | docs: showcase BCI Nexus platform and icon | [failure](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41216785363) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 38,
+            "excerpt": "| 17 | 2026-10-31 20:40:31 UTC | [`f3696392bca`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/f3696392bcafe515c349818fd99f322440fdb93a) | feat(gui): native unified Sentinel Nexus BCIBot BCILock and training inventory | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41240009428) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 43,
+            "excerpt": "| 22 | 2026-10-31 21:02:25 UTC | [`39c717bee52`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/39c717bee52d75463d868ee0b7d1a88d9a03fc27) | fix(agent): use authenticated private Unix socket instead of internal-network published port | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41241695207) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 44,
+            "excerpt": "| 23 | 2026-10-31 21:15:49 UTC | [`8bc481adf5c`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/8bc481adf5c58bda5c6d1c182c57e2f0f3198319) | feat(swarm): role-based BCIBot orchestration and approved network observers | [failure](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41242764921) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 51,
+            "excerpt": "| 30 | 2026-10-31 21:26:56 UTC | [`f80f38ed209`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/f80f38ed20964aa271068be4570cb5ca3074657b) | fix(gui): clear and refocus BCIBot prompt on accepted dispatch | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41243636672) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 52,
+            "excerpt": "| 31 | 2026-10-31 21:33:29 UTC | [`ef718a8210c`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/ef718a8210c46fb24415f501f8838b710de968ba) | feat(gui): auto-updating hidden Sentinel data and consolidated JSON export menu | [failure](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41244155666) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "92b611ea908488fd3526e2fec053a6e780b383a0",
+            "log_timestamp": "2026-10-31T14:08:44Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "8a1e3ed417abdf52d32f1f4340d22ebd971f537a",
+            "log_timestamp": "2026-10-31T14:22:43Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "b1a2bf7356f8b829f191a6a430fe42c322959f19",
+            "log_timestamp": "2026-10-31T14:30:19Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "09e84c83056d8684bbf1a7a269220eae79799c6f",
+            "log_timestamp": "2026-10-31T14:55:16Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "54d1229c92b934e67d7c65810c7fa55f37cae7b4",
+            "log_timestamp": "2026-10-31T15:50:48Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "f3696392bcafe515c349818fd99f322440fdb93a",
+            "log_timestamp": "2026-10-31T20:40:31Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "39c717bee52d75463d868ee0b7d1a88d9a03fc27",
+            "log_timestamp": "2026-10-31T21:02:25Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "8bc481adf5c58bda5c6d1c182c57e2f0f3198319",
+            "log_timestamp": "2026-10-31T21:15:49Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "f80f38ed20964aa271068be4570cb5ca3074657b",
+            "log_timestamp": "2026-10-31T21:26:56Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "ef718a8210c46fb24415f501f8838b710de968ba",
+            "log_timestamp": "2026-10-31T21:33:29Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "SECURITY.md",
+      "project_number": "P0009",
+      "document_number": "D000008",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000008-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "e9362b97d8a43763f4444f18494dadf0cbe1990b96af3a2503fcfc94b36dcfab",
+      "bytes": 1380,
+      "github_blob_sha": "dc6fe1548d4a74a186007c0856ff39b8408ee734",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "b1a2bf7356f8b829f191a6a430fe42c322959f19",
+          "author_date": "2026-10-31T14:30:19Z",
+          "committer_date": "2026-10-31T14:30:19Z",
+          "subject": "feat: add Nexus read-only integration CLI, adapters, journal, and tests"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "b1a2bf7356f8b829f191a6a430fe42c322959f19",
+          "author_date": "2026-10-31T14:30:19Z",
+          "committer_date": "2026-10-31T14:30:19Z",
+          "subject": "feat: add Nexus read-only integration CLI, adapters, journal, and tests"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 24,
+            "excerpt": "| 03 | 2026-10-31 14:30:19 UTC | [`b1a2bf7356f`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/b1a2bf7356f8b829f191a6a430fe42c322959f19) | feat: add Nexus read-only integration CLI, adapters, journal, and tests | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41210476241) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "b1a2bf7356f8b829f191a6a430fe42c322959f19",
+            "log_timestamp": "2026-10-31T14:30:19Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "assets/README.md",
+      "project_number": "P0009",
+      "document_number": "D000009",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000009-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "3c688cba575488a43050269fff7beffe8140eaff53140da966ea9a86347472f8",
+      "bytes": 526,
+      "github_blob_sha": "7acaa9d7fcf470e3629b68b4b07cffb3fe34296e",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "8c93daf64f0d70328d4a89db635815926b8719bf",
+          "author_date": "2026-10-31T15:50:47Z",
+          "committer_date": "2026-10-31T15:50:47Z",
+          "subject": "docs: document Nexus artwork provenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "8c93daf64f0d70328d4a89db635815926b8719bf",
+          "author_date": "2026-10-31T15:50:47Z",
+          "committer_date": "2026-10-31T15:50:47Z",
+          "subject": "docs: document Nexus artwork provenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 35,
+            "excerpt": "| 14 | 2026-10-31 15:50:47 UTC | [`8c93daf64f0`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/8c93daf64f0d70328d4a89db635815926b8719bf) | docs: document Nexus artwork provenance | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41216783386) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "8c93daf64f0d70328d4a89db635815926b8719bf",
+            "log_timestamp": "2026-10-31T15:50:47Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "project_number": "P0009",
+      "document_number": "D000010",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000010-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d923904a0a980c2a1c57f864bf35c6319f0f594561d538de72415ece3519c36a",
+      "bytes": 803,
+      "github_blob_sha": "ffba2408df936dbc2ce57b2185c4c16440176cb7",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "92b611ea908488fd3526e2fec053a6e780b383a0",
+          "author_date": "2026-10-31T14:08:44Z",
+          "committer_date": "2026-10-31T14:08:44Z",
+          "subject": "Initial BCI Nexus integration architecture"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "92b611ea908488fd3526e2fec053a6e780b383a0",
+          "author_date": "2026-10-31T14:08:44Z",
+          "committer_date": "2026-10-31T14:08:44Z",
+          "subject": "Initial BCI Nexus integration architecture"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 22,
+            "excerpt": "| 01 | 2026-10-31 14:08:44 UTC | [`92b611ea908`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/92b611ea908488fd3526e2fec053a6e780b383a0) | Initial BCI Nexus integration architecture | no per-commit workflow evidence |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "92b611ea908488fd3526e2fec053a6e780b383a0",
+            "log_timestamp": "2026-10-31T14:08:44Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/BCIBOT_FOUNDATION.md",
+      "project_number": "P0009",
+      "document_number": "D000011",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000011-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "fc25178f8d36f0dcdbd58b4abe866ff8dddfcdcc32ecb00d9304fcd3b7ea91b5",
+      "bytes": 4015,
+      "github_blob_sha": "0098a4ec90c6d0d4f6abb247217e6dc33e0d2b1d",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "b2ba546c0891c4c09e0904c75a49869e19260130",
+          "author_date": "2026-10-31T14:54:59Z",
+          "committer_date": "2026-10-31T14:54:59Z",
+          "subject": "docs: establish BCIBot first-party Nexus development foundation"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "b2ba546c0891c4c09e0904c75a49869e19260130",
+          "author_date": "2026-10-31T14:54:59Z",
+          "committer_date": "2026-10-31T14:54:59Z",
+          "subject": "docs: establish BCIBot first-party Nexus development foundation"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 28,
+            "excerpt": "| 07 | 2026-10-31 14:54:59 UTC | [`b2ba546c089`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/b2ba546c0891c4c09e0904c75a49869e19260130) | docs: establish BCIBot first-party Nexus development foundation | [failure](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41212337128) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "b2ba546c0891c4c09e0904c75a49869e19260130",
+            "log_timestamp": "2026-10-31T14:54:59Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/DEVELOPERS_LOG.md",
+      "project_number": "P0009",
+      "document_number": "D000012",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000012-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+      "bytes": 20690,
+      "github_blob_sha": "fadf3b4e5119178500444969c5512d514d7d69bc",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "44be833120cc57a8e4aa24469235f90917d05af5",
+          "author_date": "2026-11-02T00:38:53Z",
+          "committer_date": "2026-11-02T00:38:53Z",
+          "subject": "docs(training): record verified Stage-3 completion and Stage-4 corpus gate"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "d5833745bc0dfeeb0b18d6b8c300866186aff799",
+          "author_date": "2026-10-31T21:58:59Z",
+          "committer_date": "2026-10-31T21:58:59Z",
+          "subject": "docs(history): reconcile 33 Nexus commits with chat-based developer updates"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "DEVELOPER_OR_HISTORY_LOG_SOURCE",
+        "references": [],
+        "note": "This log is preserved and hashed as source evidence; its entries are checked against available Git history where referenced by other documents."
+      }
+    },
+    {
+      "path": "docs/DOCKER_AGENT.md",
+      "project_number": "P0009",
+      "document_number": "D000013",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000013-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "0c511fb41f91492df0bafa118b8e40a20d33ba147e272881d1905eaab6d43dbe",
+      "bytes": 2749,
+      "github_blob_sha": "30863abf105724fd04ef451bedccf801f1d17780",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "39c717bee52d75463d868ee0b7d1a88d9a03fc27",
+          "author_date": "2026-10-31T21:02:25Z",
+          "committer_date": "2026-10-31T21:02:25Z",
+          "subject": "fix(agent): use authenticated private Unix socket instead of internal-network published port"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "f97fc4b294af19172e58121572d5edbaff09da62",
+          "author_date": "2026-10-31T20:41:59Z",
+          "committer_date": "2026-10-31T20:41:59Z",
+          "subject": "feat(agent): authenticated container shell and isolated Docker deployment"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 39,
+            "excerpt": "| 18 | 2026-10-31 20:41:59 UTC | [`f97fc4b294a`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/f97fc4b294af19172e58121572d5edbaff09da62) | feat(agent): authenticated container shell and isolated Docker deployment | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41240124570) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 43,
+            "excerpt": "| 22 | 2026-10-31 21:02:25 UTC | [`39c717bee52`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/39c717bee52d75463d868ee0b7d1a88d9a03fc27) | fix(agent): use authenticated private Unix socket instead of internal-network published port | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41241695207) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "f97fc4b294af19172e58121572d5edbaff09da62",
+            "log_timestamp": "2026-10-31T20:41:59Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "39c717bee52d75463d868ee0b7d1a88d9a03fc27",
+            "log_timestamp": "2026-10-31T21:02:25Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/INTEGRATIONS.md",
+      "project_number": "P0009",
+      "document_number": "D000014",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000014-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "0bca4d9fab6d6e7195b6bcf9cfae9ad18e6b46bacae38f44df57ac9b853133c4",
+      "bytes": 9940,
+      "github_blob_sha": "76ac2f59fe893d88ebba26307cea967c6af9d1ff",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "8a1e3ed417abdf52d32f1f4340d22ebd971f537a",
+          "author_date": "2026-10-31T14:22:43Z",
+          "committer_date": "2026-10-31T14:22:43Z",
+          "subject": "docs: publish verified Nexus three-project integration register"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "8a1e3ed417abdf52d32f1f4340d22ebd971f537a",
+          "author_date": "2026-10-31T14:22:43Z",
+          "committer_date": "2026-10-31T14:22:43Z",
+          "subject": "docs: publish verified Nexus three-project integration register"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 23,
+            "excerpt": "| 02 | 2026-10-31 14:22:43 UTC | [`8a1e3ed417a`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/8a1e3ed417abdf52d32f1f4340d22ebd971f537a) | docs: publish verified Nexus three-project integration register | no per-commit workflow evidence |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "8a1e3ed417abdf52d32f1f4340d22ebd971f537a",
+            "log_timestamp": "2026-10-31T14:22:43Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/MODEL_SELECTION_RATIONALE.md",
+      "project_number": "P0009",
+      "document_number": "D000015",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000015-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "9a2e48e1abc687c916b7dbc9e172fa18a64484f01b1e6a465ad5cff11d45feda",
+      "bytes": 14319,
+      "github_blob_sha": "4b93d377383a89267d25e63176c3fa28c4ef1668",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "**Decision date:** November 1, 2026"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "44be833120cc57a8e4aa24469235f90917d05af5",
+          "author_date": "2026-11-02T00:38:53Z",
+          "committer_date": "2026-11-02T00:38:53Z",
+          "subject": "docs(training): record verified Stage-3 completion and Stage-4 corpus gate"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "08dd0cda49f6b18e2a4357f398f1244d9015798d",
+          "author_date": "2026-11-01T23:02:25Z",
+          "committer_date": "2026-11-01T23:02:25Z",
+          "subject": "docs(architecture): record Qwen3-1.7B selection rationale and promotion gates"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 115,
+            "excerpt": "- Confirmed the production service, agent execution policy, BCILock enforcement and model-promotion authority are unchanged. See docs/MODEL_SELECTION_RATIONALE.md.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/QWEN3_REBUILD_2026-11-01.md",
+      "project_number": "P0009",
+      "document_number": "D000016",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000016-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "ddc4efd5643cfddd988ca3e17f50a347c26fffc2effa1e40b6937c8f4da2635c",
+      "bytes": 5827,
+      "github_blob_sha": "b7955b558db331ba0eb94a02b2c60856db67f9f0",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "**Evidence date:** 2026-11-01"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "44be833120cc57a8e4aa24469235f90917d05af5",
+          "author_date": "2026-11-02T00:38:53Z",
+          "committer_date": "2026-11-02T00:38:53Z",
+          "subject": "docs(training): record verified Stage-3 completion and Stage-4 corpus gate"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "27047059001f60920f0b8ec44cec7dd5f4e9c6a6",
+          "author_date": "2026-11-01T22:35:44Z",
+          "committer_date": "2026-11-01T22:35:44Z",
+          "subject": "docs(training): consolidate Qwen3 rebuild and Stage-3 dataset handoff"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 108,
+            "excerpt": "- This consolidated publication contains source, documentation, and hash manifests only. See docs/QWEN3_REBUILD_2026-11-01.md.",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/RUNBOOK.md",
+      "project_number": "P0009",
+      "document_number": "D000017",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000017-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "41f01499499edb9e42d7a8009543c7029f0e19b23863c2cc6f8616e1c4bf753b",
+      "bytes": 2472,
+      "github_blob_sha": "c255054bacc1361786972d1fd1eba0c495eb06e2",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "9dd65edb67e5cc860f016faed4691a7672e39d9b",
+          "author_date": "2026-10-31T14:55:18Z",
+          "committer_date": "2026-10-31T14:55:18Z",
+          "subject": "docs: integrate BCIBot agent actions and development into Nexus"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "b1a2bf7356f8b829f191a6a430fe42c322959f19",
+          "author_date": "2026-10-31T14:30:19Z",
+          "committer_date": "2026-10-31T14:30:19Z",
+          "subject": "feat: add Nexus read-only integration CLI, adapters, journal, and tests"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 24,
+            "excerpt": "| 03 | 2026-10-31 14:30:19 UTC | [`b1a2bf7356f`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/b1a2bf7356f8b829f191a6a430fe42c322959f19) | feat: add Nexus read-only integration CLI, adapters, journal, and tests | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41210476241) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 30,
+            "excerpt": "| 09 | 2026-10-31 14:55:18 UTC | [`9dd65edb67e`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/9dd65edb67e5cc860f016faed4691a7672e39d9b) | docs: integrate BCIBot agent actions and development into Nexus | [failure](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41212364478) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "b1a2bf7356f8b829f191a6a430fe42c322959f19",
+            "log_timestamp": "2026-10-31T14:30:19Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "9dd65edb67e5cc860f016faed4691a7672e39d9b",
+            "log_timestamp": "2026-10-31T14:55:18Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/STAGE3_COMPLETION_2026-11-01.md",
+      "project_number": "P0009",
+      "document_number": "D000018",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000018-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "99ec5ad8e9479db3692156b94591c9ffd3bd294fc69695dea36b01040b807bf9",
+      "bytes": 5620,
+      "github_blob_sha": "cf738f097acd5e3ac1f2f8d6e07620a920c3549f",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "**Recorded date:** 2026-11-01"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "44be833120cc57a8e4aa24469235f90917d05af5",
+          "author_date": "2026-11-02T00:38:53Z",
+          "committer_date": "2026-11-02T00:38:53Z",
+          "subject": "docs(training): record verified Stage-3 completion and Stage-4 corpus gate"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "44be833120cc57a8e4aa24469235f90917d05af5",
+          "author_date": "2026-11-02T00:38:53Z",
+          "committer_date": "2026-11-02T00:38:53Z",
+          "subject": "docs(training): record verified Stage-3 completion and Stage-4 corpus gate"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 119,
+            "excerpt": "The operator supplied a local Stage-3 verification summary showing `[BCI][PASS]` for completion and `adapter_model.safetensors` integrity, optimizer Step 250/250, baseline loss 3.6284115075254117 and final loss 1.694576641500351. Final adapter SHA-256: `f8a50f1ba9b2a2b1df2a1d8f5f365ad090be641f463e2d9af0417b9a0805d78d`. The local `STAGE3-SHA256SUMS` was created. The assistant has not independently fetched the workstation checkpoint bytes. The archive `BCI-Nexus-Specialist-Datasets-v1.0.0.zip` was located and hash-checked in the project library; its Forge corpus is structurally valid synthetic multi-turn data and **requires a separate Stage-4 serializer** before continuing fine-tuning. No Stag",
+            "document_path_mentioned": true
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/SWARM.md",
+      "project_number": "P0009",
+      "document_number": "D000019",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000019-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "c806307dfa937c0899c19201fea21f42ede45bd0abe9e7c7d79d3e9dc9091d9e",
+      "bytes": 1741,
+      "github_blob_sha": "defc0558d31b35a461e30e74dd96f5fada352de3",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "91539a1b0d982a8519ab836782a08da603f7c7ce",
+          "author_date": "2026-10-31T21:20:17Z",
+          "committer_date": "2026-10-31T21:20:17Z",
+          "subject": "fix(swarm): route endpoint surveys to approved observer and correct advisory verification semantics"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "8bc481adf5c58bda5c6d1c182c57e2f0f3198319",
+          "author_date": "2026-10-31T21:15:49Z",
+          "committer_date": "2026-10-31T21:15:49Z",
+          "subject": "feat(swarm): role-based BCIBot orchestration and approved network observers"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 44,
+            "excerpt": "| 23 | 2026-10-31 21:15:49 UTC | [`8bc481adf5c`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/8bc481adf5c58bda5c6d1c182c57e2f0f3198319) | feat(swarm): role-based BCIBot orchestration and approved network observers | [failure](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41242764921) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 47,
+            "excerpt": "| 26 | 2026-10-31 21:20:17 UTC | [`91539a1b0d9`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/91539a1b0d982a8519ab836782a08da603f7c7ce) | fix(swarm): route endpoint surveys to approved observer and correct advisory verification semantics | [failure](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41243117680) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "8bc481adf5c58bda5c6d1c182c57e2f0f3198319",
+            "log_timestamp": "2026-10-31T21:15:49Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "91539a1b0d982a8519ab836782a08da603f7c7ce",
+            "log_timestamp": "2026-10-31T21:20:17Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/UNIFIED_GUI.md",
+      "project_number": "P0009",
+      "document_number": "D000020",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000020-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "e2294e4492edc7912ca7d584f21db82c29e4b3b51153266216b85357595a0707",
+      "bytes": 3709,
+      "github_blob_sha": "e3500931bff35e2dc8a71c8f1e86afdb8a611450",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ef718a8210c46fb24415f501f8838b710de968ba",
+          "author_date": "2026-10-31T21:33:29Z",
+          "committer_date": "2026-10-31T21:33:29Z",
+          "subject": "feat(gui): auto-updating hidden Sentinel data and consolidated JSON export menu"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "f3696392bcafe515c349818fd99f322440fdb93a",
+          "author_date": "2026-10-31T20:40:31Z",
+          "committer_date": "2026-10-31T20:40:31Z",
+          "subject": "feat(gui): native unified Sentinel Nexus BCIBot BCILock and training inventory"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "LATEST_COMMIT_DATE_MATCH",
+        "latest_document_change_explicitly_covered": true,
+        "references": [
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 38,
+            "excerpt": "| 17 | 2026-10-31 20:40:31 UTC | [`f3696392bca`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/f3696392bcafe515c349818fd99f322440fdb93a) | feat(gui): native unified Sentinel Nexus BCIBot BCILock and training inventory | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41240009428) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 39,
+            "excerpt": "| 18 | 2026-10-31 20:41:59 UTC | [`f97fc4b294a`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/f97fc4b294af19172e58121572d5edbaff09da62) | feat(agent): authenticated container shell and isolated Docker deployment | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41240124570) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 41,
+            "excerpt": "| 20 | 2026-10-31 20:44:50 UTC | [`bab5ec67825`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/bab5ec6782516473f1945361523633efca9a996f) | fix(gui): preserve live Sentinel capture path across source checkout | [failure](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41240337506) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 43,
+            "excerpt": "| 22 | 2026-10-31 21:02:25 UTC | [`39c717bee52`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/39c717bee52d75463d868ee0b7d1a88d9a03fc27) | fix(agent): use authenticated private Unix socket instead of internal-network published port | [success](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41241695207) |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/DEVELOPERS_LOG.md",
+            "log_sha256": "c852f023137e919c231e2818328e6250c80904b4f5d1c9f70c13f221ab69ce42",
+            "log_kind": "developer_log",
+            "line": 52,
+            "excerpt": "| 31 | 2026-10-31 21:33:29 UTC | [`ef718a8210c`](https://github.com/BeaconComputingInitiative/BCI-Nexus/commit/ef718a8210c46fb24415f501f8838b710de968ba) | feat(gui): auto-updating hidden Sentinel data and consolidated JSON export menu | [failure](https://github.com/BeaconComputingInitiative/BCI-Nexus/actions/runs/41244155666) |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [
+          {
+            "commit": "f3696392bcafe515c349818fd99f322440fdb93a",
+            "log_timestamp": "2026-10-31T20:40:31Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "f97fc4b294af19172e58121572d5edbaff09da62",
+            "log_timestamp": "2026-10-31T20:41:59Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "bab5ec6782516473f1945361523633efca9a996f",
+            "log_timestamp": "2026-10-31T20:44:50Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "39c717bee52d75463d868ee0b7d1a88d9a03fc27",
+            "log_timestamp": "2026-10-31T21:02:25Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          },
+          {
+            "commit": "ef718a8210c46fb24415f501f8838b710de968ba",
+            "log_timestamp": "2026-10-31T21:33:29Z",
+            "matching_git_fields": [
+              "author_date",
+              "committer_date"
+            ]
+          }
+        ],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "training/rebuild/README.md",
+      "project_number": "P0009",
+      "document_number": "D000021",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0009-D000021-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d65ca2cf05ed6c52e3b2f6c480c6132b93608e06f0be715a31315d68fe86c314",
+      "bytes": 1437,
+      "github_blob_sha": "7f461b2b5afe90df1f56be15c9df80d91e2827d0",
+      "source_snapshot_commit": "44be833120cc57a8e4aa24469235f90917d05af5",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "27047059001f60920f0b8ec44cec7dd5f4e9c6a6",
+          "author_date": "2026-11-01T22:35:44Z",
+          "committer_date": "2026-11-01T22:35:44Z",
+          "subject": "docs(training): consolidate Qwen3 rebuild and Stage-3 dataset handoff"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "27047059001f60920f0b8ec44cec7dd5f4e9c6a6",
+          "author_date": "2026-11-01T22:35:44Z",
+          "committer_date": "2026-11-01T22:35:44Z",
+          "subject": "docs(training): consolidate Qwen3 rebuild and Stage-3 dataset handoff"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    }
+  ]
+}
